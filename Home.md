@@ -1,0 +1,3 @@
+RRSA (Reliable refugee storytellers association) is a youth refugee-led non-profit organization. Our goal is to provide easy access to information in order to evoke positive change for refugees and their partners. We are a community of refugee storytellers and self-taught citizen journalists who share our experiences and stories to raise awareness and promote understanding about the refugee crisis. We believe that by sharing our stories, we can promote empathy and understanding among people from different backgrounds. We also provide financial assistance and educational support to refugees in need.**
+![OSM SSD](https://github.com/SSRF2024/Reliable/assets/166446757/68e5cf96-dd46-40de-96c5-e18249a08c96)
+**
